@@ -7,8 +7,8 @@ Set up a ProxyVM as a VPN gateway using iptables and CLI scripts
 This method is more involved than the one above, but has anti-leak features that also make the connection _fail closed_ should it be interrupted. It has been tested with Fedora 23 and Debian 8 templates.
 
 1. Create a new VM, name it, click the ProxyVM radio button, and choose a color and template.
+![](https://github.com/JavaScriptDude/QubesStuff/QubesPIA/vpn_pia_new_vm.png)
 
-[[https://github.com/JavaScriptDude/QubesStuff/QubesPIA/vpn_pia_new_vm.png|alt=new_vm]]
     
     Note: Do not enable NetworkManager in the ProxyVM, as it can interfere with the scripts' DNS features. If you enabled NetworkManager or used other methods in a previous attempt, do not re-use the old ProxyVM... Create a new one according to this step.
     
