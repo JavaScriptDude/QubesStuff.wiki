@@ -8,8 +8,7 @@ This method is more involved than the one above, but has anti-leak features that
 
 1. Create a new VM, name it, click the ProxyVM radio button, and choose a color and template.
 
-    
-    ![Create\_New\_VM.png](/attachment/wiki/VPN/Create_New_VM.png)
+    [Create New VM](https://github.com/JavaScriptDude/QubesStuff/QubesPIA/vpn_pia_new_vm.png)
     
     Note: Do not enable NetworkManager in the ProxyVM, as it can interfere with the scripts' DNS features. If you enabled NetworkManager or used other methods in a previous attempt, do not re-use the old ProxyVM... Create a new one according to this step.
     
